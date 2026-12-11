@@ -1,1 +1,0 @@
-This is to test the cloning project in local repo 
